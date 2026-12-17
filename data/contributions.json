@@ -1837,12 +1837,17 @@
     },
     {
       "date": "2026-12-16",
-      "level": 1,
-      "count": 1
+      "level": 2,
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "level": 0,
+      "count": 0
     }
   ],
-  "year_total": 186,
-  "current_streak": 2,
+  "year_total": 187,
+  "current_streak": 0,
   "longest_streak": 88,
   "best_day": {
     "date": "2026-11-14",
@@ -1861,7 +1866,7 @@
     "2026-09": 38,
     "2026-10": 31,
     "2026-11": 52,
-    "2026-12": 25
+    "2026-12": 26
   },
-  "generated_at": "2026-12-16T17:21:32Z"
+  "generated_at": "2026-12-17T13:19:53Z"
 }
